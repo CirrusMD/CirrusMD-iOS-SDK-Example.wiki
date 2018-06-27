@@ -4,3 +4,4 @@ The screenshots below highlight most of the possible UI displayed in the SDK. Th
 ![screens-2](https://user-images.githubusercontent.com/12459/41735689-8c02769a-7547-11e8-8d2f-d6397ff1ff24.jpg)
 ![screens-3](https://user-images.githubusercontent.com/12459/41735690-8c1e56e4-7547-11e8-89d2-fd41330eb28c.jpg)
 ![screens-4](https://user-images.githubusercontent.com/12459/41735691-8c36b41e-7547-11e8-9700-5d27cd478289.jpg)
+![screens-5](https://user-images.githubusercontent.com/12459/42001795-5d8dd6b2-7a22-11e8-95e9-510698d7af4a.jpg)
